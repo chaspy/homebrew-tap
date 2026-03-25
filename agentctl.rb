@@ -5,21 +5,21 @@
 class Agentctl < Formula
   desc "CLI tool for managing multiple coding agent sessions"
   homepage "https://github.com/chaspy/agentctl"
-  version "0.1.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chaspy/agentctl/releases/download/v0.1.0/agentctl_0.1.0_darwin_amd64.tar.gz"
-      sha256 "93536f316dec0ff1a3348f4ba6513412a16dd812a3e21cd1e28c4af0f171377a"
+      url "https://github.com/chaspy/agentctl/releases/download/v0.2.1/agentctl_0.2.1_darwin_amd64.tar.gz"
+      sha256 "8e782660362070e8478fffc2c8cd057af26d62ff616f0c385a842547c4b266e7"
 
       define_method(:install) do
         bin.install "agentctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chaspy/agentctl/releases/download/v0.1.0/agentctl_0.1.0_darwin_arm64.tar.gz"
-      sha256 "f8061c905e79437bb55eedd1a838de6accf073e830bb1ad8f52ff943f18aec4b"
+      url "https://github.com/chaspy/agentctl/releases/download/v0.2.1/agentctl_0.2.1_darwin_arm64.tar.gz"
+      sha256 "9fc1c363e5c6a20e8933ff31b9a821aaf681bf6a6157edc20186f48431f781b6"
 
       define_method(:install) do
         bin.install "agentctl"
@@ -29,15 +29,15 @@ class Agentctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chaspy/agentctl/releases/download/v0.1.0/agentctl_0.1.0_linux_amd64.tar.gz"
-      sha256 "e2a38bc97716044fda28e1a546f8cd4d2609fc6e589384876334ff5f0c297573"
+      url "https://github.com/chaspy/agentctl/releases/download/v0.2.1/agentctl_0.2.1_linux_amd64.tar.gz"
+      sha256 "2cd8a05efb8a3cbef560d555b1e667511491ae2ffaf8adb21680874b6e494a0b"
       define_method(:install) do
         bin.install "agentctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chaspy/agentctl/releases/download/v0.1.0/agentctl_0.1.0_linux_arm64.tar.gz"
-      sha256 "d76d0a5fe646cd58fd644f0315f435d986d7a58d110316b453107451f882bb86"
+      url "https://github.com/chaspy/agentctl/releases/download/v0.2.1/agentctl_0.2.1_linux_arm64.tar.gz"
+      sha256 "f12f0641a0c8e75170fc4483e04561cd1f1e67f062117e961ee20e1f8ca0e0c2"
       define_method(:install) do
         bin.install "agentctl"
       end
